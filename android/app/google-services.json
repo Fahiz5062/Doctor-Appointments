@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "765206566341",
+    "project_id": "doctorappointment-dda5b",
+    "storage_bucket": "doctorappointment-dda5b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765206566341:android:672e176b6d4b272101a7ac",
+        "android_client_info": {
+          "package_name": "com.example.doctor_appointment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_43WQFvw_FRe70u46icDH5wxWf8RX5mE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
